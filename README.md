@@ -4,5 +4,5 @@
 ![g1](https://raw.githubusercontent.com/saeed-alghamdi/Emojis/refs/heads/main/Emojis/GIFS/1.gif)
 
 
-### analyze json file
+### analyze json file with search bar
 ![g2](https://raw.githubusercontent.com/saeed-alghamdi/Emojis/refs/heads/main/Emojis/GIFS/2.gif)
